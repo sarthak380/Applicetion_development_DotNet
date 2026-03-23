@@ -1,0 +1,14 @@
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.AssemblyInfoInputs.cache
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.AssemblyInfo.cs
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.csproj.CoreCompileInputs.cache
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\bin\Debug\net10.0\Genrix_labadExprshan.exe
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\bin\Debug\net10.0\Genrix_labadExprshan.deps.json
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\bin\Debug\net10.0\Genrix_labadExprshan.runtimeconfig.json
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\bin\Debug\net10.0\Genrix_labadExprshan.dll
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\bin\Debug\net10.0\Genrix_labadExprshan.pdb
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.dll
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\refint\Genrix_labadExprshan.dll
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.pdb
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\Genrix_labadExprshan.genruntimeconfig.cache
+C:\Lab_Net\Genrix_labadExprshan\Genrix_labadExprshan\obj\Debug\net10.0\ref\Genrix_labadExprshan.dll

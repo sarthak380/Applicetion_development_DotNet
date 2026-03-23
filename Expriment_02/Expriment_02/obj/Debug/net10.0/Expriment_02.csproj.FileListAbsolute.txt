@@ -1,0 +1,14 @@
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.AssemblyInfoInputs.cache
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.AssemblyInfo.cs
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.csproj.CoreCompileInputs.cache
+C:\Lab_Net\Expriment_02\Expriment_02\bin\Debug\net10.0\Expriment_02.exe
+C:\Lab_Net\Expriment_02\Expriment_02\bin\Debug\net10.0\Expriment_02.deps.json
+C:\Lab_Net\Expriment_02\Expriment_02\bin\Debug\net10.0\Expriment_02.runtimeconfig.json
+C:\Lab_Net\Expriment_02\Expriment_02\bin\Debug\net10.0\Expriment_02.dll
+C:\Lab_Net\Expriment_02\Expriment_02\bin\Debug\net10.0\Expriment_02.pdb
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.dll
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\refint\Expriment_02.dll
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.pdb
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\Expriment_02.genruntimeconfig.cache
+C:\Lab_Net\Expriment_02\Expriment_02\obj\Debug\net10.0\ref\Expriment_02.dll

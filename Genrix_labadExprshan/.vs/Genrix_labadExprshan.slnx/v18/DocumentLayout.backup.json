@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Lab_Net\\Genrix_labadExprshan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC03D596-0445-4685-A76E-31B417068A02}|Genrix_labadExprshan\\Genrix_labadExprshan.csproj|c:\\lab_net\\genrix_labadexprshan\\genrix_labadexprshan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC03D596-0445-4685-A76E-31B417068A02}|Genrix_labadExprshan\\Genrix_labadExprshan.csproj|solutionrelative:genrix_labadexprshan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Lab_Net\\Genrix_labadExprshan\\Genrix_labadExprshan\\Program.cs",
+              "RelativeDocumentMoniker": "Genrix_labadExprshan\\Program.cs",
+              "ToolTip": "C:\\Lab_Net\\Genrix_labadExprshan\\Genrix_labadExprshan\\Program.cs",
+              "RelativeToolTip": "Genrix_labadExprshan\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T05:22:50.238Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
